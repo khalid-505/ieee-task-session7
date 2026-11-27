@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Store</title>
+    <link href="./src/output.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 font-medium">
+    <header class="flex flex-row justify-around p-[10px] bg-white shadow-sm">
+      <h1 class="font-bold text-xl">
+        Nova <span class="text-indigo-600">Store</span>
+      </h1>
+      <nav class="flex gap-[20px] items-center text-slate-600">
+        <a href="#" class="hover:text-indigo-600 text-sm duration-[0.3s]"
+          >Home</a
+        >
+        <a href="#" class="hover:text-indigo-600 text-sm duration-[0.3s]"
+          >Products</a
+        >
+        <a href="#" class="hover:text-indigo-600 text-sm duration-[0.3s]"
+          >Categories</a
+        >
+        <a href="#" class="hover:text-indigo-600 text-sm duration-[0.3s]"
+          >About</a
+        >
+        <a href="#" class="hover:text-indigo-600 text-sm duration-[0.3s]"
+          >Contact</a
+        >
+      </nav>
+
+      <button
+        class="text-sm bg-indigo-600 rounded-xl p-1.5 w-[80px] text-white cursor-pointer shadow-sm hover:bg-indigo-500 active:bg-indigo-400"
+      >
+        Sign in
+      </button>
+    </header>
+    <!-- Featured Products -->
+    <section class="mx-32">
+      <div class="flex justify-between m-[50px]">
+        <div>
+          <h1 class="text-2xl text-bold text-slate-900">Featured Products</h1>
+          <p class="text-slate-500 text-[11px]">
+            Handpicked items our customers love this week.
+          </p>
+        </div>
+        <!-- Categories -->
+        <div class="flex gap-7">
+          <button
+            class="border-slate-200 rounded-2xl w-12 text-[9px] p-[5px] h-6 cursor-pointer shadow-sm hover:shadow-md hover:bg-indigo-600 hover:text-white duration-[0.3s] bg-indigo-600 text-white"
+          >
+            All
+          </button>
+          <button
+            class="border-slate-200 rounded-2xl w-12 text-[9px] p-[5px] h-6 cursor-pointer shadow-sm hover:shadow-md hover:bg-indigo-600 hover:text-white duration-[0.3s]"
+          >
+            Audio
+          </button>
+          <button
+            class="border-slate-200 rounded-2xl w-20 text-[9px] p-[5px] h-6 cursor-pointer shadow-sm hover:shadow-md hover:bg-indigo-600 hover:text-white duration-[0.3s]"
+          >
+            Wearables
+          </button>
+          <button
+            class="border-slate-200 rounded-2xl w-20 text-[9px] p-[5px] h-6 cursor-pointer shadow-sm hover:shadow-md hover:bg-indigo-600 hover:text-white duration-[0.3s]"
+          >
+            Accessories
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- cards -->
+    <section
+      class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mx-10 md:mx-24 lg:mx-48"
+    >
+      <!-- Card 1 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="relative w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <span
+            class="absolute text-[8px] bg-rose-400 p-1 rounded-xl left-1 top-1 text-white"
+            >-20%</span
+          >
+          <img
+            src="/images/headphones.jpg"
+            alt="headphones"
+            class="w-40 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">AUDIO</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">
+          Wireless Headphones
+        </h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.8 (120)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">
+          $79 <del class="text-slate-400 font-normal text-xs">$99</del>
+        </p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="relative w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <span
+            class="absolute text-[9px] bg-green-500 p-1 rounded-xl left-1 top-1 text-white w-[30px] text-center"
+            >new</span
+          >
+          <img
+            src="/images/smart-watch.jpg"
+            alt="smart watch"
+            class="w-40 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">WEARABLES</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">Smart Watch</h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.5 (86)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">$149</p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <img
+            src="/images/sneakers.jpg"
+            alt="sneakers"
+            class="w-30 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">FASHION</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">
+          Running Sneakers
+        </h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.9 (210)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">$89</p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="relative w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <span
+            class="absolute text-[8px] bg-rose-400 p-1 rounded-xl left-1 top-1 text-white"
+            >-20%</span
+          >
+          <img
+            src="/images/backpack.jpg"
+            alt="backpack"
+            class="w-40 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">ACCESSORIES</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">
+          Travel Backpack
+        </h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.6 (64)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">
+          $59 <del class="text-slate-400 font-normal text-xs">$74</del>
+        </p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <img
+            src="/images/camera.png"
+            alt="Instant Camera"
+            class="w-40 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">ELECTRONICS</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">
+          Instant Camera
+        </h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.4 (52)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">$119</p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="relative w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <span
+            class="absolute text-[9px] bg-green-500 p-1 rounded-xl left-1 top-1 text-white w-[30px] text-center"
+            >new</span
+          >
+          <img
+            src="/images/sunglasses.png"
+            alt="Classic Sunglasses"
+            class="w-40 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">ACCESSORIES</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">
+          Classic Sunglasses
+        </h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.7 (98)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">$39</p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <img
+            src="/images/cups.jpg"
+            alt="Ceramic Mug"
+            class="w-40 h-24 rounded-2xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">HOME</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">Ceramic Mug</h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.3 (41)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">$15</p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="border border-slate-100 p-4 rounded-2xl bg-white shadow-sm">
+        <div
+          class="w-full h-28 bg-sky-50 rounded-xl overflow-hidden flex items-center justify-center"
+        >
+          <img
+            src="/images/laptop-stand.jpg"
+            alt="Laptop Stand"
+            class="w-40 h-24 rounded-xl object-contain"
+          />
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-3 tracking-wide">OFFICE</p>
+        <h3 class="font-semibold text-sm mt-1 text-slate-800">Laptop Stand</h3>
+        <p class="text-xs mt-1 text-slate-500">
+          ⭐⭐⭐⭐⭐ <span>4.8 (75)</span>
+        </p>
+        <p class="mt-1.5 font-bold text-sm">
+          $45 <del class="text-slate-400 font-normal text-xs">$55</del>
+        </p>
+        <button
+          class="w-full bg-slate-900 text-white text-xs rounded-lg py-2 mt-3 hover:bg-slate-800 transition cursor-pointer"
+        >
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </body>
+</html>
