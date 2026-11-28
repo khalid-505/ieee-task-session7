@@ -8,11 +8,19 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body class="bg-slate-50 text-slate-800 font-medium">
-    <header class="flex flex-row justify-around p-[10px] bg-white shadow-sm">
-      <h1 class="font-bold text-xl">
+    <header
+      class="flex items-center justify-between p-[10px] bg-white shadow-sm"
+    >
+      <h1
+        class="font-bold text-xl flex items-center gap-2 shrink-0 whitespace-nowrap"
+      >
+        <span
+          class="inline-flex justify-center items-center w-[34px] h-[32px] bg-[#4f46e5] text-[#ffffff] font-bold rounded-[7px] text-[17px] p-1.5"
+          >N</span
+        >
         Nova <span class="text-indigo-600">Store</span>
       </h1>
-      <nav class="flex gap-[20px] items-center text-slate-600">
+      <nav class="hidden md:flex gap-5 items-center text-slate-600">
         <a href="#" class="hover:text-indigo-600 text-sm duration-[0.3s]"
           >Home</a
         >
@@ -29,24 +37,28 @@
           >Contact</a
         >
       </nav>
-
-      <button
-        class="text-sm bg-indigo-600 rounded-xl p-1.5 w-[80px] text-white cursor-pointer shadow-sm hover:bg-indigo-500 active:bg-indigo-400"
-      >
-        Sign in
-      </button>
+      <div>
+        <button
+          class="transition-[0.3] text-sm bg-indigo-600 rounded-xl py-2 px-3 text-white cursor-pointer shadow-sm hover:bg-indigo-500 active:bg-indigo-400"
+        >
+          Sign in
+        </button>
+        <button class="md:hidden text-2xl ml-1">☰</button>
+      </div>
     </header>
     <!-- Featured Products -->
     <section class="mx-32">
-      <div class="flex justify-between m-[50px]">
-        <div>
+      <div
+        class="flex m-10 lg:m-[50px] md:flex-col md:items-center lg:flex-row lg:justify-between flex-col items-center"
+      >
+        <div class="md:flex md:flex-col">
           <h1 class="text-2xl text-bold text-slate-900">Featured Products</h1>
           <p class="text-slate-500 text-[11px]">
             Handpicked items our customers love this week.
           </p>
         </div>
         <!-- Categories -->
-        <div class="flex gap-7">
+        <div class="flex gap-7 mt-5">
           <button
             class="border-slate-200 rounded-2xl w-12 text-[9px] p-[5px] h-6 cursor-pointer shadow-sm hover:shadow-md hover:bg-indigo-600 hover:text-white duration-[0.3s] bg-indigo-600 text-white"
           >
@@ -307,5 +319,111 @@
         </button>
       </div>
     </section>
+
+    <!-- Footer -->
+    <footer
+      class="w-full bg-[#0F172A] mt-10 p-10 pb-3 overflow-hidden sm: mt-1"
+    >
+      <!-- part 1 -->
+      <section
+        class="flex flex-col gap-8 md:flex-col md:justify-center md:mx-10 lg:mx-20 mb-7 lg:flex-row lg:justify-between"
+      >
+        <div>
+          <h1 class="text-[#FFFFFF]">
+            <span
+              class="inline-flex justify-center items-center w-[28px] h-[28px] bg-[#4f46e5] text-[#ffffff] font-bold rounded-[7px] text-[15px] p-1.5"
+              >N</span
+            >
+            Nova <span class="text-indigo-600">Store</span>
+          </h1>
+          <p class="w-3xs text-[#64748B] text-xs mt-2">
+            Quality products at fair prices, delivered fast to your door.
+          </p>
+        </div>
+        <!-- shop -->
+        <div>
+          <p class="text-[#FFFFFF] text-sm">Shop</p>
+          <ul>
+            <li class="text-[#64748B] text-xs mt-2">
+              <a href="#">New Arrivals</a>
+            </li>
+            <li class="text-[#64748B] text-xs mt-2">
+              <a href="#">Best Sellers</a>
+            </li>
+            <li class="text-[#64748B] text-xs mt-2"><a href="#">Sale</a></li>
+            <li class="text-[#64748B] text-xs mt-2">
+              <a href="#">Gift Cards</a>
+            </li>
+          </ul>
+        </div>
+        <!-- company -->
+        <div>
+          <p class="text-[#FFFFFF] text-sm">Company</p>
+          <ul>
+            <li class="text-[#64748B] text-xs mt-2">
+              <a href="#">About Us</a>
+            </li>
+            <li class="text-[#64748B] text-xs mt-2"><a href="#">Careers</a></li>
+            <li class="text-[#64748B] text-xs mt-2"><a href="#">Contact</a></li>
+            <li class="text-[#64748B] text-xs mt-2"><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <!-- Newsletter -->
+        <div>
+          <p class="text-[#FFFFFF] text-sm">Newsletter</p>
+          <p class="text-[#64748B] text-xs mt-2 max-w-2xs">
+            Get 10% off your first order and hear about new drops.
+          </p>
+          <form class="flex flex-col sm:flex-row gap-2 mt-5">
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Your Email"
+              class="text-[#FFFFFF] text-xs border-[#2a3548] p-2 mr-2 rounded-md outline-0 bg-[#1e293c] placeholder:text-[#999] placeholder:opacity-[0.6] mt-1.5"
+            />
+            <input
+              type="submit"
+              name="subscribe"
+              id="subscribe"
+              value="Subscribe"
+              class="text-[#FFFFFF] text-xs mt-2 bg-[#4f46e5] p-[10px] rounded-md cursor-pointer hover:bg-indigo-500"
+            />
+          </form>
+        </div>
+      </section>
+      <!-- part2 -->
+      <hr class="mx-4 md:mx-20 lg:mx-40" />
+      <section
+        class="flex flex-col-reverse items-center sm:flex-row mt-4 mx-4 md:mx-20 md:flex-row md:justify-around lg:flex-row lg:justify-between lg:mx-32"
+      >
+        <p class="text-[#64748B] text-xs mt-2">
+          © 2026 Nova Store. All rights reserved.
+        </p>
+
+        <ul class="flex gap-3 text-[#64748B] text-xs">
+          <li
+            class="bg-[#1e293c] p-1 rounded-[50%] w-[26px] h-[26px] text-center font-bold text-xs hover:bg-[#263247] cursor-pointer"
+          >
+            <a href="#">f</a>
+          </li>
+          <li
+            class="bg-[#1e293c] p-1 rounded-[50%] w-[26px] h-[26px] text-center font-bold text-xs hover:bg-[#263247] cursor-pointer"
+          >
+            <a href="#">in</a>
+          </li>
+          <li
+            class="bg-[#1e293c] p-1 rounded-[50%] w-[26px] h-[26px] text-center font-bold text-xs hover:bg-[#263247] cursor-pointer"
+          >
+            <a href="#">x</a>
+          </li>
+          <li
+            class="bg-[#1e293c] p-1 rounded-[50%] w-[26px] h-[26px] text-center font-bold text-xs hover:bg-[#263247] cursor-pointer"
+          >
+            <a href="#">ig</a>
+          </li>
+        </ul>
+      </section>
+    </footer>
   </body>
 </html>
